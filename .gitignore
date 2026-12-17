@@ -38,3 +38,4 @@ package.json
 package-lock.json
 yarn.lock
 
+config.bat
